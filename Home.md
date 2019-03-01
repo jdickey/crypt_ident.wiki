@@ -6,4 +6,4 @@ So far, we have some demo code for people to borrow and/or critique. It consists
 2. `ProhibitGuest`, as the name suggests, is what you would include in the CACs for a page that requires Authentication prior to access; and
 3. `RequireGuest` is the opposite; it prohibits Authenticated Users from accessing an endpoint implemented using a CAC including that module. Examples of where you'd want to use this would be for your app's login or registration actions; if a User is already Authenticated, there's no need for him to re-Authenticate, correct?
 
-What is a Guest User, you ask?
+What is a [[Guest User|The Guest User]], you ask?
