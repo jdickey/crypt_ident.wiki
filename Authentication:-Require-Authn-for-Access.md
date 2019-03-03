@@ -8,7 +8,7 @@ This module, courtesy of logic implemented in `CommonAuthn`, will also expose a 
 
 As discussed, this is a refinement of the [["common authentication" module|The Common Authentication Base Module, Annotated]]:
 
-```
+```ruby
 # frozen_string_literal: true
 
 require_relative './common_authn'
